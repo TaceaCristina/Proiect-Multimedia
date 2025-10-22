@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Player</title>
+    <link rel="stylesheet" href="2_1094_TACEA_MIHAELA_CRISTINA.css">
+</head>
+<body>
+    <div id="app">
+        <canvas id="videoCanvas" width="640" height="360"></canvas>
+        <canvas id="previewCanvas" style="position: absolute; display: none; z-index: 10;"></canvas>
+        
+        <label for="effectSelector">Alege efect:</label>
+        <select id="effectSelector">
+            <option value="none">Niciun efect</option>
+            <option value="grayscale">Alb-Negru</option>
+            <option value="sepia">Sepia</option>
+            <option value="invert">Invert</option>
+        </select>
+
+        <div id="playlist">
+            <ul id="videoList"></ul>
+            <input type="file" id="addVideo" accept="video/*" multiple>
+        </div>
+    </div>
+    <script src="2_1094_TACEA_MIHAELA_CRISTINA.js"></script>
+</body>
+</html>
